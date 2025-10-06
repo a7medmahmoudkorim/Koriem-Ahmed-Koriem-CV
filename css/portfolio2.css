@@ -99,7 +99,6 @@
 
 
     .cont {
-        background-image: url(img/home-bg-2.jpg);
         height: 100vh;
         width: 83%;
         display: flex;
@@ -310,5 +309,6 @@
 
 
 }
+
 
 @media (max-device-width:768px) {}
